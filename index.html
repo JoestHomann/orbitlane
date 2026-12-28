@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>orbitlane prototype</title>
+<meta name="claude:search" content="Clickable website prototype for orbitlane, a space procurement platform. Visitors describe a need in plain language, get it translated into technical requirements, compare offers across existing capabilities, hosted payloads and dedicated missions, and request a quote. White and indigo look with a large Earth. All offers are sample data.">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<noscript><p class="nojs">This preview cannot run the prototype, so buttons and links do nothing here. Please open the web link you were given, or open this file in a browser on a computer.</p></noscript>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#home" aria-label="orbitlane home"></a>
+    <button class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="#capabilities">Capabilities</a>
+      <a href="#suppliers">Suppliers</a>
+      <a href="#enterprise">For Enterprise</a>
+      <a href="#requests" id="navreq">My requests</a>
+      <a class="btn small" href="#brief">Find a capability</a>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1"></main>
+<footer class="foot">
+  <div class="wrap footgrid">
+    <div><a class="brand light" href="#home" aria-label="orbitlane home"></a><p>Space procurement platform for enterprise.</p></div>
+    <div><a href="#brief">Find a capability</a><a href="#capabilities">Browse capabilities</a><a href="#requests">My requests</a></div>
+    <div><a href="#suppliers">List your capacity</a><a href="#enterprise">For Enterprise</a></div>
+    <p class="note">Clickable prototype. All offers, prices and dates are sample data, and nothing you enter leaves this browser.</p>
+  </div>
+</footer>
+<div id="tray" class="tray" hidden></div>
+<div id="live" class="sr" aria-live="polite"></div>
+<script src="data.js"></script>
+<script src="art.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
