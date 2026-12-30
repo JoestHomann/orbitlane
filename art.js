@@ -1,7 +1,8 @@
 // Vector artwork: logo and the satellite whose coloured part shows what the customer gets.
 const markSVG = `<svg class="mark" viewBox="62 60 442 446" aria-hidden="true"><g fill="var(--l1)"><path d="M78 336A214 214 0 0 1 388 94L384 102A200 200 0 0 0 97 329Z"/><path d="M150 443A213 213 0 0 0 495 285L488 285A203 203 0 0 1 167 434Z"/><circle cx="442" cy="126" r="26"/></g><g fill="var(--l2)"><path d="M182 381C300 345 455 265 482 205C490 187 484 177 473 167L479 163C498 177 500 197 492 216C465 280 320 360 183 386Z"/><circle cx="124" cy="388" r="36"/></g></svg>`;
 
-function satellite(route) {
+// route: existing, hosted, dedicated or none (nothing coloured). say = false hides the drawing from screen readers.
+function satellite(route, say = true) {
   const C = Math.cos(Math.PI / 6);
   const P = (x, y, z) => [(x - y) * C, (x + y) * 0.5 - z];
   const path = pts => 'M' + pts.map(p => p.map(v => v.toFixed(1)).join(' ')).join('L') + 'Z';
@@ -38,5 +39,5 @@ function satellite(route) {
   s += box(22, 22, 136, 78, 78, 176, route === 'hosted' || all);
   s += line(P(90, 12, 136), P(90, 12, 206), 's') + `<circle class="dot${k}" cx="${P(90, 12, 206)[0]}" cy="${P(90, 12, 206)[1]}" r="4"/>`;
   s += line(P(100, 50, 68), P(126, 50, 68), 's') + wing(126, 362);
-  return `<svg class="sat" viewBox="-300 -215 610 425" role="img" aria-label="Satellite drawing. ${ROUTES[route].get}.">${s}</svg>`;
+  return `<svg class="sat" viewBox="-300 -215 610 425" ${say && ROUTES[route] ? `role="img" aria-label="Satellite drawing. ${ROUTES[route].get}."` : 'aria-hidden="true"'}>${s}</svg>`;
 }

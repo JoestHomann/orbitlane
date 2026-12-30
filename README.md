@@ -7,9 +7,9 @@ Open `index.html` in a browser. No build step, no server, no internet connection
 1. Start page: click the example **test a sensor**
 2. Go through the three steps. The dark panel translates the answers into technical requirements.
 3. Results: the existing-capability route is ruled out, hosted payloads fit. Tick two offers and open **Compare**.
-4. **Request a quote**, fill in the form, then use **Demo: skip to next stage** under My requests. The provider's name appears with the quotes. After the last stage you can write a review, which then shows on the offer page.
+4. **Request a quote**, fill in the form, then use **Demo: skip to next stage** twice under My requests. Accept the brokerage terms to see the provider's name, then accept the quote. After the last stage you can write a review, which then shows on the offer page.
 
-To start over, delete the request and choose an example on the start page again.
+To start over, use **Delete everything stored here** on the Privacy page.
 
 ## Files
 | File | Content |
@@ -24,12 +24,19 @@ To start over, delete the request and choose an example on the start page again.
 ## What is real and what is not
 - All offers, prices, lead times and orbits are **sample data**.
 - Forms send nothing. Entries stay in the browser (localStorage).
-- The 5% commission is a model assumption (slide 8). The $2,500 minimum fee for small orders is only a placeholder in the speaker notes. Both are set at the top of `data.js`.
+- The 5% commission and the $2,500 minimum fee are model assumptions (slide 8). Both are set at the top of `data.js`.
 - Satellite and operator figures on the start page come from slide 5 of the interim presentation (7 January 2027). Launch costs with years come from two NASA Ames papers, linked on the page.
 - Provider profiles are sample data. Reviews only appear if you write one yourself in the demo.
 
+## To be decided by the team
+All of these are constants at the top of `data.js`:
+- `TERMS_MONTHS`: how long an order with an introduced provider has to go through orbitlane (12 months, decided)
+- `REPLY`: the promised answer time (target: two working days for a first personal answer). `SEARCH_TIME`: target for the provider search (ten working days)
+- `STUDY_PRICE`: example price of a feasibility study ($4,000, about 5 to 7 working days for one person)
+- `IMPRINT`: names, postal address and phone are filled in. `info@orbitlane.eu` is marked as planned until you have registered the domain. Then remove `planned`; the site then also shows a contact line for pilot customers
+
 ## Before this goes public
-Fill in `IMPRINT` in `data.js`. Empty required entries are marked as missing on the Impressum page. Have Impressum and privacy text checked before you collect real requests.
+Register the domain and activate the email in `IMPRINT` (`data.js`). Have Impressum and privacy text checked before you collect real requests.
 
 ## Licences
 Plus Jakarta Sans and IBM Plex Sans: SIL Open Font License 1.1. Earth image: own rendering, made from the Earth and cloud textures shipped with the npm package three-globe (MIT).
