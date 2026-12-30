@@ -4,9 +4,9 @@ Clickable prototype
 Open `index.html` in a browser. No build step, no server, no internet connection needed.
 
 ## Demo path (about 2 minutes)
-1. Start page: click the example **test a sensor**
-2. Go through the three steps. The dark panel translates the answers into technical requirements.
-3. Results: the existing-capability route is ruled out, hosted payloads fit. Tick two offers and open **Compare**.
+1. Start page: click **Find a capability** and pick **Test a chip or sensor in orbit**, then the size **Palm of a hand** and low power
+1. Start page: click **Find a capability** and pick **Test a chip or sensor in orbit**.
+2. Go through the three steps with **Fits in a palm** and **A bike light**. The dark panel translates the answers into technical requirements.
 4. **Request a quote**, fill in the form, then use **Demo: skip to next stage** twice under My requests. Accept the brokerage terms to see the provider's name, then accept the quote. After the last stage you can write a review, which then shows on the offer page.
 
 To start over, use **Delete everything stored here** on the Privacy page.

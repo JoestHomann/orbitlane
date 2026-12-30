@@ -234,9 +234,8 @@ home: () => ['Describe your need. We find the route.', `
 <section class="hero"><img class="earth" src="assets/earth.webp" alt="" width="1800" height="1800">
   <svg class="orbits" viewBox="0 0 1000 800" aria-hidden="true"><path d="M230 800C300 380 620 60 1010 70"/><path d="M300 800C350 610 450 430 660 430"/><circle class="m1" r="9"/><circle class="m2" r="7"/><path d="M850 150v44M828 172h44M150 700v44M128 722h44"/></svg>
   <div class="wrap"><div class="lead"><h1>Describe your need.<br>We find the route.</h1>
-  <p>For chip and sensor makers and research groups that need to test in orbit. We compare three routes and broker the cheapest fit.</p>
-  <a class="btn" href="#brief">Find a capability</a>
-  <p class="try">Or start from an example: <button data-ex="chip">test a sensor</button><button data-ex="material">expose a coating</button><button data-ex="thermal">map heat loss</button></p></div></div></section>
+  <p>For companies and research teams that want to use space without running their own satellite. We compare three routes and broker the cheapest fit.</p>
+  <a class="btn" href="#brief">Find a capability</a></div></div></section>
 
 <section class="wrap pad who"><div class="split"><h2>Describe the need. We handle the rest.</h2><p>Without a space team, you ask scattered providers one by one and get answers you can’t compare. We take over everything after the first step.</p></div>
   <table class="lanes"><thead><tr><th scope="col">Step</th><th scope="col">Today</th><th scope="col">With orbitlane</th></tr></thead><tbody>
@@ -534,7 +533,6 @@ document.addEventListener('click', e => {
   const t = e.target.closest('button,a'); if (!t) return; const d = t.dataset;
   if (t.id === 'menu') return menu(!$('#nav').classList.contains('open'));
   if (t.matches('.skip')) { e.preventDefault(); main.focus(); return; }
-  if (d.ex) { S.edit = { ...fresh(), need: d.ex, text: NEEDS[d.ex].ex, size: 'palm', power: 'low', days: NEEDS[d.ex].days }; save(); return go('brief'); }
   if (d.route) panel(d.route);
   if (d.see) { S.filters = { q: '', r: d.see, n: '', s: 'price' }; save(); }
   if ('edit' in d && S.brief) { S.edit = { ...S.brief }; save(); }

@@ -25,12 +25,11 @@ nav{display:flex;align-items:center;gap:30px}nav a:not(.btn){text-decoration:non
 .foot{border-top:1px solid #434a78;background:var(--ink);color:#DCDFEF;--l1:#fff;--l2:#8391EE}.foot .brand,.foot a{color:#fff}.footgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:28px;padding-block:52px 32px}.footgrid div:not(:first-child) a{display:block;padding:9px 0;text-decoration:none}.foot a:hover{color:var(--soft)}.foot .note{grid-column:1/-1;border-top:1px solid #434a78;padding-top:20px;margin:0}
 /* home */
 .hero{position:relative;overflow:hidden;min-height:min(740px,calc(100dvh - 73px));display:flex;align-items:center;isolation:isolate}
-.hero .wrap{padding-block:56px}.lead{max-width:620px}.hero h1{font-size:clamp(44px,4.5vw,64px);line-height:1.08}.lead>p:not(.try){font-size:20px;margin:22px 0 32px;max-width:32em}
+.hero .wrap{padding-block:56px}.lead{max-width:620px}.hero h1{font-size:clamp(44px,4.5vw,64px);line-height:1.08}.lead>p{font-size:20px;margin:22px 0 32px;max-width:32em}
 .earth{position:absolute;z-index:-2;right:0;bottom:0;height:86%;width:auto;aspect-ratio:1;max-width:none}
 .orbits{position:absolute;z-index:-1;right:0;bottom:0;height:100%;aspect-ratio:1000/800;fill:none;stroke:var(--mute);stroke-width:1.2}.orbits circle{stroke:none;fill:var(--ink)}.orbits .m2{fill:var(--peri)}
 .m1{offset-path:path("M230 800C300 380 620 60 1010 70");offset-distance:62%}.m2{offset-path:path("M300 800C350 610 450 430 660 430");offset-distance:70%}
 @media(prefers-reduced-motion:no-preference){.m1{animation:fly1 4.5s ease-out}.m2{animation:fly2 4.5s ease-out}@keyframes fly1{from{offset-distance:12%}}@keyframes fly2{from{offset-distance:100%}}}
-.try{margin-top:26px;font-size:16px}.try button{background:none;border:0;font:inherit;color:var(--ink);text-decoration:underline;text-decoration-color:var(--peri);text-underline-offset:4px;padding:10px 7px;cursor:pointer}.try button:hover{color:var(--peri)}
 .split{display:grid;grid-template-columns:1.25fr 1fr;gap:20px 64px;align-items:end}.split>p{font-size:19px}
 .lanes{width:100%;border-collapse:collapse;margin-top:44px;font-size:18px}.lanes th,.lanes td{text-align:start;padding:15px 0;border-bottom:1px solid var(--line);width:33%}.lanes thead th{font-size:16px;font-weight:500;color:var(--body)}.lanes tbody th{font-weight:500;color:var(--ink)}.lanes i{display:inline-block;width:14px;height:14px;border-radius:50%;margin-inline-end:12px;background:var(--ink)}.lanes i.us{background:var(--peri)}.lanes td:last-child{color:var(--ink);font-weight:500}
 .dark{background:var(--ink);color:#DCDFEF;--sf:#24294A;--ss:#C3C8E3}.dark h2,.dark a{color:#fff}.dark a:hover{color:var(--soft)}
@@ -104,7 +103,7 @@ input[type=radio]:checked{border-color:var(--peri);background-image:radial-gradi
 input[type=checkbox]:checked{border-color:var(--peri);background-color:var(--peri);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8.5l3 3 6-7' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E")}
 .needs .opt:last-child{grid-column:1/-1}.hint{margin:-6px 0 14px}.said{margin-top:8px;max-width:66ch;color:var(--ink);overflow-wrap:anywhere}.brief dd,.legal td{overflow-wrap:anywhere}
 @media(max-width:1180px){.hero{display:block;min-height:0;padding-bottom:min(80vw,600px)}.hero .wrap{padding-block:44px 0}.earth{height:auto;width:min(86vw,640px)}.orbits{height:min(88vw,660px)}}
-.proto{margin:0;background:var(--ink);color:#fff;font-size:14px;line-height:1.4;padding:7px 0}.proto .wrap{display:block}main{min-height:85vh;overflow-wrap:break-word}.req,.card,.rev,.mine,.quote{overflow-wrap:anywhere}
+main{min-height:85vh;overflow-wrap:break-word}.req,.card,.rev,.mine,.quote{overflow-wrap:anywhere}
 .trayed{scroll-padding-bottom:88px}.go .link,.undo .link{padding:0 4px}.link[data-del]:first-child{padding:0}
 .ends{display:flex;justify-content:space-between;font-size:14px}.ends i{font-style:normal}.tight{margin-bottom:6px}.tight input{max-width:240px}
 .ask{border:1.5px solid var(--peri);border-radius:6px;background:var(--lav);padding:18px;margin:-8px 0 26px;color:var(--ink);display:grid;gap:14px}.warn{background:#F6E1E5}.info .link{color:var(--ink)}
